@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archives
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Misc
+*.log
